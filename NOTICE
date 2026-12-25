@@ -1,0 +1,21 @@
+Unconditional Lean 4.34.1 Formalization of OEIS A274721 (`twoband-a274721`)
+Copyright 2026 Guillaume (GitHub: ijointables)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party attributions
+------------------------
+1. Upstream statement (`OMAStatements/S_oeis_a274721.lean`):
+   Unmodified statement file from Left to Solve (https://github.com/lefttosolve2/open-math-agents),
+   Apache License 2.0, Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+   Original conjecture source: OEIS A274721 (https://oeis.org/A274721), Credit: Sudharsan Rajendiran
+   (CC BY-SA 4.0).
+
+2. `TwoBand/A274721/DirectEndgame.lean`:
+   Adapted from earlier conditional reduction work building on the Left to Solve A274721 reduction
+   (Apache License 2.0).
+
+3. External Lean dependency (`OAI/`):
+   Fetched separately by `scripts/setup.sh` from https://github.com/openai/math at pinned commit
+   `25d68c071b4859f800ddbe07a3d51f37830104d2` (OpenAI Math, Lean 4.34.1). Not vendored in this
+   repository; retains its original upstream license and attribution.
